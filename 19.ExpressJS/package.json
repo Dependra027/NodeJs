@@ -1,0 +1,15 @@
+{
+  "name": "expapp",
+  "version": "1.0.0",
+  "description": "express tut",
+  "main": "1.Basics.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "author": "Dependra",
+  "license": "ISC",
+  "dependencies": {
+    "expapp": "file:",
+    "express": "^4.19.2"
+  }
+}
